@@ -5,4 +5,4 @@ This lab taught me how to use GitHub as a collaborative tool for requirements en
 One challenge was formatting the Wiki in Markdown—I’m used to coding, not writing structured docs, so getting headers and lists right took a few tries. Another hiccup was understanding how issues link to the Project board; I accidentally added an issue to the wrong column at first. Also, creating the Use Case Diagram was tricky since I’m new to Draw.io—aligning actors and use cases neatly was a bit tedious. Overall, these were minor but taught me to double-check my work and plan my steps upfront.
 
 ## Takeaways
-GitHub’s tools (Wiki, Issues, Projects) make requirements management dynamic and team-friendly. I’ll definitely use this approach in future projects, especially for organizing complex tasks like my Kifiya challenges.
+GitHub’s tools (Wiki, Issues, Projects) make requirements management dynamic and team-friendly. I’ll definitely use this approach in future projects.
