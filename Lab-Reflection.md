@@ -1,0 +1,8 @@
+## What I Learned About Managing Requirements Collaboratively
+This lab taught me how to use GitHub as a collaborative tool for requirements engineering. By creating issues for each functional requirement, I saw how to break down a project into manageable tasks that a team could track. Labels like `type: functional` and `priority: high` helped prioritize work, which mirrors real-world software development where clarity on what’s critical is key. The GitHub Project board (Kanban style) was eye-opening—it visualized progress (To Do, In Progress, Done), making it easy to imagine a team coordinating remotely. The Wiki centralized documentation, which I found perfect for sharing a single source of truth with stakeholders.
+
+## Challenges Faced Using GitHub
+One challenge was formatting the Wiki in Markdown—I’m used to coding, not writing structured docs, so getting headers and lists right took a few tries. Another hiccup was understanding how issues link to the Project board; I accidentally added an issue to the wrong column at first. Also, creating the Use Case Diagram was tricky since I’m new to Draw.io—aligning actors and use cases neatly was a bit tedious. Overall, these were minor but taught me to double-check my work and plan my steps upfront.
+
+## Takeaways
+GitHub’s tools (Wiki, Issues, Projects) make requirements management dynamic and team-friendly. I’ll definitely use this approach in future projects, especially for organizing complex tasks like my Kifiya challenges.
